@@ -22,7 +22,7 @@ class _CategoryTilesState extends State<CategoryTiles> {
   Widget build(BuildContext context) {
     return Container(
       child: Stack(
-        children: [Image.asset(widget.image!, width: 120, height: 60)],
+        children: [Image.asset(widget.image!, width: 220, height: 120)],
       ),
     );
   }
