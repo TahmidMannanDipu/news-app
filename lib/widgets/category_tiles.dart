@@ -20,10 +20,22 @@ class _CategoryTilesState extends State<CategoryTiles> {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      child: Stack(
-        children: [Image.asset(widget.image!, width: 220, height: 120)],
-      ),
+    return Stack(
+      children: [
+        Image.asset(widget.image!, width: 200, height: 120),
+        Positioned(
+          left: 32,
+          top: 90,
+          child: Text(
+            "${widget.categoryName}",
+            style: TextStyle(
+              color: Colors.white,
+              fontSize: 22,
+              fontWeight: FontWeight.bold,
+            ),
+          ),
+        ),
+      ],
     );
   }
 }

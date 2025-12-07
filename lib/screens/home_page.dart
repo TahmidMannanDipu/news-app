@@ -40,7 +40,7 @@ class _HomePageState extends State<HomePage> {
         centerTitle: true,
       ),
       body: ListView.builder(
-        shrinkWrap: true,
+          shrinkWrap: true,
         scrollDirection: Axis.horizontal,
           itemCount: categories.length,
           itemBuilder: (context, index){
